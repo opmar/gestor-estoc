@@ -29,7 +29,7 @@ public class Main {
             System.out.println("Error esperat -> " + e.getMessage());
         }
 
-        System.out.println("\n== Articles ==");
+        System.out.println("\n== INVENTARI ==");
         servei.llistarArticles().forEach(System.out::println);
 
         System.out.println("\n== Historial de FIX-05 ==");
